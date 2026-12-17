@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brinco el zorro</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <main>
+    <h1>Brinco el zorro</h1>
+    <div class="marcador">
+      <span>Monedas: <b id="monedas">0</b></span>
+      <span>Vidas: <b id="vidas">3</b></span>
+    </div>
+    <canvas id="juego" width="800" height="480" aria-label="Juego de plataformas"></canvas>
+    <p>Muévete con ← → (o A y D), salta con espacio, ↑ o W. Reinicia con R.</p>
+    <div class="controles">
+      <button data-tecla="izq" aria-label="Izquierda">◀</button>
+      <button data-tecla="der" aria-label="Derecha">▶</button>
+      <button data-tecla="salto">Saltar</button>
+      <button id="reiniciar">Reiniciar</button>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
